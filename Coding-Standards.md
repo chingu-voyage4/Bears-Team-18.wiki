@@ -8,7 +8,7 @@ Give your variables a type where possible & predictable, and use the `let` keywo
 > e.g. `const one: number = 1`, or `let result: number = someNumber * someOtherNumber`
 
 ### Indentation & spacing
-Configure your VSCode editor to indent with tabs, and set the size to 4 spaces.  You can do this by clicking the menu on the bottom right-hand side of the window, and selecting `Indent using tabs` and then `4` as you go through the menus.
+Configure your VSCode editor to indent with tabs, and set the size to 4 spaces.  You can do this by clicking the menu on the bottom right-hand side of the window, and selecting `Indent using tabs` and then `2` as you go through the menus.
 
 When writing a block of code, i.e. a method or class definition, put the opening curly brace on the same line as the name and give one line of padding
 ```javascript
