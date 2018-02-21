@@ -44,3 +44,7 @@ $   git rebase develop
 This will merge the changes to the `develop` branch into your branch, and reduce the chance of merge conflicts when your branch gets merged into `develop`.  
 
 It is possible, and indeed quite likely given the team size, that you will get file conflicts when you attempt to rebase.
+
+# Important Note
+use `merge`- if the branch is published
+use `rebase`- if the branch isn't published
