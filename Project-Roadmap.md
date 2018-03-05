@@ -10,7 +10,7 @@
 The absolute essential functionality
  * 2D Body image showing  
  * User can select the muscle group and the exercise level
- * Output- list of exercises accordingly to the choice- group of muscles + level
+ * Output- list of exercises accordingly to the choice- a group of muscles + level
 
 # Possible extensions
 * user account +  tracking progress
@@ -18,7 +18,7 @@ The absolute essential functionality
 * option to save favourites
 * option to like /dislike exercises
 * option to custom select from the exercise database
-* Search bar with Youtube API - query: exercise name return: first  youtube result 
+* Search bar with Youtube API - query: exercise name return: first  youtube result (??)
 
 # Sprint breakdown
 
