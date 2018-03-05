@@ -18,6 +18,7 @@ The absolute essential functionality
 * option to save favourites
 * option to like /dislike exercises
 * option to custom select from the exercise database
+* Search bar with Youtube API - query: exercise name return: first  youtube result 
 
 # Sprint breakdown
 
